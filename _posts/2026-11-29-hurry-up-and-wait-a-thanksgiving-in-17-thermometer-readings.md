@@ -1,6 +1,6 @@
 ---
 title: "Hurry up and wait: a Thanksgiving in 17 thermometer readings"
-date: 2026-11-26
+date: 2026-11-29
 description: Two precooked Popeyes turkeys were due on the table at noon for
   about 20 people. At 9:23 AM the math had them ready at 5:22 PM, so I spent
   the morning sending a robot thermometer readings.

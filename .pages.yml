@@ -37,6 +37,10 @@ content:
         label: Description
         type: text
         description: One line for search results and link previews.
+      - name: image
+        label: Preview image
+        type: image
+        description: Shown when the post is shared. Leave empty to use the site card. Best at 1200x630.
       - name: tags
         label: Tags
         type: string

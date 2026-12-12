@@ -1,6 +1,7 @@
 title: Working Copy_final_this_one
 description: A blog on writing, design, technology, and my experience stumbling through everything.
 url: "https://blog.wptk.org"
+default_image: /icons/social-card.png  # link-preview image for pages without their own `image`
 baseurl: ""
 timezone: America/New_York
 

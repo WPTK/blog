@@ -3,16 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- assign desc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
+  {%- if page.description %}
+  {%- assign desc = page.description | markdownify | strip_html %}
+  {%- else %}
+  {%- assign desc = page.excerpt | default: site.description | strip_html | truncatewords: 35, "…" %}
+  {%- endif %}
+  {%- assign desc = desc | normalize_whitespace | strip %}
   {%- if page.layout == 'home' %}
   {%- assign full_title = site.title %}
   {%- else %}
   {%- assign full_title = page.title | append: " — " | append: site.title %}
   {%- endif %}
   <title>{{ full_title | escape }}</title>
-  <meta name="description" content="{{ desc | escape }}">
+  <meta name="description" content="{{ desc | escape_once }}">
   <meta property="og:title" content="{{ full_title | escape }}">
-  <meta property="og:description" content="{{ desc | escape }}">
+  <meta property="og:description" content="{{ desc | escape_once }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta name="theme-color" content="#f7f9fc">
